@@ -18,11 +18,20 @@ The goal is to build practical skills for numerical computing and array manipula
 - Checking array dimensions using `ndim`
 - Hands-on practice with NumPy arrays
 
+### Day 2: Array Creation and Data Types ✅
+
+- Creating arrays using `np.zeros()` and `np.ones()`
+- Generating sequences using `np.arange()`
+- Creating evenly spaced values using `np.linspace()`
+- Understanding array data types using `.dtype`
+- Specifying data types using the `dtype` parameter
+- Converting data types using `.astype()`
+- Practical exercises on array creation and type conversion
+
 ## Progress
 
-**7-Day NumPy Learning Sprint — In Progress 🚀**
-
-Completed the initial hands-on practice with NumPy arrays, dimensions, and basic vectorized operations.
+- Days Completed: 2/7
+- Current Status: In Progress 🚀
 
 ## Tools
 
