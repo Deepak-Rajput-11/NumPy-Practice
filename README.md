@@ -28,9 +28,22 @@ The goal is to build practical skills for numerical computing and array manipula
 - Converting data types using `.astype()`
 - Practical exercises on array creation and type conversion
 
+### Day 3: Array Indexing, Slicing and Reshaping ✅
+
+- Accessing array elements using positive indexing
+- Accessing elements using negative indexing
+- Extracting elements using array slicing
+- Using step values in slicing
+- Reversing arrays using slicing
+- Accessing elements in 2D arrays using row and column indexes
+- Selecting specific rows and columns using 2D slicing
+- Changing array dimensions using `.reshape()`
+- Converting multidimensional arrays into 1D arrays using `.flatten()`
+- Practical exercises on indexing, slicing and reshaping
+
 ## Progress
 
-- Days Completed: 2/7
+- Days Completed: 3/7
 - Current Status: In Progress 🚀
 
 ## Tools
