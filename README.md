@@ -41,9 +41,19 @@ The goal is to build practical skills for numerical computing and array manipula
 - Converting multidimensional arrays into 1D arrays using `.flatten()`
 - Practical exercises on indexing, slicing and reshaping
 
+### Day 4 — Array Operations
+
+- Scalar arithmetic operations on arrays
+- Element-wise arithmetic operations between arrays
+- Aggregate functions: `sum()`, `min()`, `max()`
+- Statistical functions: `mean()`, `median()`, `std()`
+- Mathematical functions: `sqrt()`, `square()`, `exp()`
+- Axis-based operations in 2D arrays (`axis=0` and `axis=1`)
+- Practical exercises using array operations and statistical functions
+
 ## Progress
 
-- Days Completed: 3/7
+- Days Completed: 4/7
 - Current Status: In Progress 🚀
 
 ## Tools
