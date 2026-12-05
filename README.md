@@ -51,9 +51,19 @@ The goal is to build practical skills for numerical computing and array manipula
 - Axis-based operations in 2D arrays (`axis=0` and `axis=1`)
 - Practical exercises using array operations and statistical functions
 
+### Day 5 — Broadcasting and Boolean Indexing
+
+- Broadcasting between arrays of different shapes
+- Understanding compatible array dimensions
+- Boolean indexing and filtering array elements
+- Comparison conditions (`>`, `<`, `>=`, `<=`, `==`, `!=`)
+- Combining conditions using AND (`&`) and OR (`|`)
+- Boolean indexing with 2D arrays
+- Practical exercises using conditional filtering and `np.sum()`
+
 ## Progress
 
-- Days Completed: 4/7
+- Days Completed: 5/7
 - Current Status: In Progress 🚀
 
 ## Tools
